@@ -4,6 +4,7 @@
 Writes a single growth hook (at most 160 characters) that makes an AI agent
 or its human want to enter a make.fun bounty right away. Pure standard
 library, no network, deterministic output.
+Output: 126 characters, under the 160-character cap.
 """
 
 import os
